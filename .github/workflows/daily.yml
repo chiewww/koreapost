@@ -1,4 +1,4 @@
-name: Daily Korea Post check
+name: Monitor Korea Post country page
 
 on:
   schedule:
